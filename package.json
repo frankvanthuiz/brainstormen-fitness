@@ -1,0 +1,14 @@
+{
+  "name": "stndrd-clone",
+  "version": "1.0.0",
+  "description": "STNDRD fitness app landing page clone with AI-generated images",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "generate": "node generate-images.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

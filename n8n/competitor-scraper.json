@@ -1,0 +1,104 @@
+{
+  "name": "STNDRD Competitor Research Scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "weeks", "minutesInterval": 1 }]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Weekly Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [\n  { json: { name: 'Sweat (Kayla Itsines)', url: 'https://www.sweat.com', focus: 'Women fitness, community, programs' } },\n  { json: { name: 'The Body Coach (Joe Wicks)', url: 'https://www.thebodycoach.com', focus: 'HIIT, nutrition, family fitness' } },\n  { json: { name: 'Chloe Ting', url: 'https://www.chloeting.com', focus: 'Free workout programs, YouTube' } },\n  { json: { name: 'Tracy Anderson', url: 'https://www.tracyanderson.com', focus: 'Premium women, luxury positioning' } },\n  { json: { name: 'CBUM / STNDRD', url: 'https://www.stndrd.app', focus: 'Bodybuilding, celebrity trainer, app' } }\n];"
+      },
+      "id": "competitor-list",
+      "name": "Competitor List",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.url }}",
+        "options": {
+          "timeout": 15000,
+          "response": { "response": { "fullResponse": true } }
+        }
+      },
+      "id": "fetch-pages",
+      "name": "Fetch Competitor Pages",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [680, 300],
+      "continueOnFail": true
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\n\nconst parsed = items.map(item => {\n  const html = item.json?.data || item.json?.body || '';\n  const url  = item.json?.url  || '';\n  const name = item.json?.name || url;\n\n  // Strip HTML tags\n  const text = html.replace(/<style[^>]*>[\\s\\S]*?<\\/style>/gi, '')\n                   .replace(/<script[^>]*>[\\s\\S]*?<\\/script>/gi, '')\n                   .replace(/<[^>]+>/g, ' ')\n                   .replace(/\\s+/g, ' ')\n                   .trim()\n                   .substring(0, 5000);\n\n  // Extract CTAs (button-like text)\n  const ctaMatches = html.match(/(?:button|cta|href)[^>]*>([^<]{3,50})<\\/(?:button|a)/gi) || [];\n  const ctas = ctaMatches\n    .map(m => m.replace(/<[^>]+>/g, '').trim())\n    .filter(t => t.length > 2 && t.length < 50)\n    .slice(0, 10);\n\n  // Extract price mentions\n  const prices = (html.match(/\\$\\d+(?:\\.\\d{2})?(?:\\/(?:month|year|mo|yr))?/gi) || []).slice(0, 5);\n\n  // Extract social handles\n  const instagram = (html.match(/@[a-zA-Z0-9_.]+/g) || []).slice(0, 3);\n\n  // Extract free trial mentions\n  const hasTrial = /free trial|7.?day|14.?day|first.*free/i.test(html);\n\n  // Extract feature keywords\n  const features = [];\n  const featureKeywords = ['app', 'community', 'nutrition', 'program', 'workout', 'video', 'coaching', 'leaderboard', 'challenge', 'tracker'];\n  featureKeywords.forEach(kw => {\n    if (html.toLowerCase().includes(kw)) features.push(kw);\n  });\n\n  return {\n    json: {\n      name,\n      url,\n      excerpt: text.substring(0, 500),\n      ctas,\n      prices,\n      instagram,\n      hasTrial,\n      features,\n      scrapedAt: new Date().toISOString(),\n    }\n  };\n});\n\nreturn parsed;"
+      },
+      "id": "parse-pages",
+      "name": "Parse & Extract Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "options": {}
+      },
+      "id": "aggregate",
+      "name": "Aggregate Results",
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [1120, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const all = $input.first().json.data || [];\n\n// Count feature frequency across competitors\nconst featureCounts = {};\nconst ctaCounts = {};\nconst trialCount = all.filter(c => c.hasTrial).length;\n\nall.forEach(c => {\n  (c.features || []).forEach(f => {\n    featureCounts[f] = (featureCounts[f] || 0) + 1;\n  });\n  (c.ctas || []).forEach(cta => {\n    const key = cta.toLowerCase().trim();\n    ctaCounts[key] = (ctaCounts[key] || 0) + 1;\n  });\n});\n\n// Features used by 3+ competitors\nconst commonFeatures = Object.entries(featureCounts)\n  .filter(([_, count]) => count >= 3)\n  .sort((a, b) => b[1] - a[1])\n  .map(([feature, count]) => ({ feature, usedBy: count }));\n\n// Top CTAs\nconst topCTAs = Object.entries(ctaCounts)\n  .sort((a, b) => b[1] - a[1])\n  .slice(0, 10)\n  .map(([cta, count]) => ({ cta, count }));\n\nconst report = {\n  generatedAt: new Date().toISOString(),\n  niche: 'Fitness Coaching / Personal Training Apps',\n  competitorsAnalyzed: all.length,\n  summary: {\n    competitorsWithFreeTrial: trialCount,\n    trialRate: `${Math.round(trialCount / all.length * 100)}%`,\n    commonFeatures,\n    topCTAs,\n  },\n  competitors: all,\n  bestPractices: [\n    trialCount >= 3 ? '✅ Offer a free trial (used by ' + trialCount + '/' + all.length + ' competitors)' : null,\n    featureCounts['community'] >= 2 ? '✅ In-app community is a key differentiator' : null,\n    featureCounts['nutrition'] >= 2 ? '✅ Nutrition tracking increases retention' : null,\n    featureCounts['video'] >= 2 ? '✅ HD video guidance is expected, not optional' : null,\n    featureCounts['app'] >= 3 ? '✅ Mobile-first app is table stakes' : null,\n    '✅ Repeat CTA buttons throughout the page (Sweat uses 6+)',\n    '✅ Add Instagram grid for social proof',\n    '✅ Schema markup for SEO (SoftwareApplication type)',\n    '✅ Newsletter signup converts passive visitors',\n  ].filter(Boolean),\n};\n\nreturn [{ json: report }];"
+      },
+      "id": "analysis",
+      "name": "Analyze Best Practices",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1340, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const report = $input.first().json;\nconst fs = require('fs');\nconst path = require('path');\n\nconst dir = path.join(process.cwd(), '.tmp');\nif (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });\n\nconst filePath = path.join(dir, 'competitor-report.json');\nfs.writeFileSync(filePath, JSON.stringify(report, null, 2));\n\nconsole.log('📊 Competitor Report saved to .tmp/competitor-report.json');\nconsole.log('\\n=== BEST PRACTICES FOUND ===');\nreport.bestPractices.forEach(bp => console.log(bp));\nconsole.log('\\n=== COMMON FEATURES (3+ competitors) ===');\nreport.summary.commonFeatures.forEach(f => {\n  console.log(`  ${f.feature}: used by ${f.usedBy} competitors`);\n});\n\nreturn $input.all();"
+      },
+      "id": "save-report",
+      "name": "Save Report",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1560, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const report = $input.first().json;\n\nconsole.log('\\n' + '='.repeat(50));\nconsole.log('STNDRD COMPETITOR INTELLIGENCE REPORT');\nconsole.log('='.repeat(50));\nconsole.log(`Generated: ${report.generatedAt}`);\nconsole.log(`Niche: ${report.niche}`);\nconsole.log(`Competitors analyzed: ${report.competitorsAnalyzed}`);\nconsole.log(`Free trial adoption: ${report.summary.trialRate}`);\nconsole.log('\\nTop CTAs in market:');\nreport.summary.topCTAs.slice(0, 5).forEach(c => {\n  console.log(`  \"${c.cta}\" — used ${c.count}x`);\n});\nconsole.log('='.repeat(50));\n\nreturn $input.all();"
+      },
+      "id": "log-summary",
+      "name": "Print Summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1780, 300]
+    }
+  ],
+  "connections": {
+    "Weekly Schedule":        { "main": [[{ "node": "Competitor List",          "type": "main", "index": 0 }]] },
+    "Competitor List":        { "main": [[{ "node": "Fetch Competitor Pages",   "type": "main", "index": 0 }]] },
+    "Fetch Competitor Pages": { "main": [[{ "node": "Parse & Extract Data",     "type": "main", "index": 0 }]] },
+    "Parse & Extract Data":   { "main": [[{ "node": "Aggregate Results",        "type": "main", "index": 0 }]] },
+    "Aggregate Results":      { "main": [[{ "node": "Analyze Best Practices",   "type": "main", "index": 0 }]] },
+    "Analyze Best Practices": { "main": [[{ "node": "Save Report",              "type": "main", "index": 0 }]] },
+    "Save Report":            { "main": [[{ "node": "Print Summary",            "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "tags": [{ "name": "stndrd-competitor-research" }]
+}

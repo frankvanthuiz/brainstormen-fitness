@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BRAINSTORMEN.EU - The premier fitness coaching platform. Set the standard with elite training programs, nutrition tracking, and global leaderboards. Start your 7-day free trial." />
+  <meta name="keywords" content="fitness app, personal training, workout programs, nutrition tracking, bodybuilding, fitness coaching" />
+  <title>BRAINSTORMEN.EU — Set The Standard</title>
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BRAINSTORMEN.EU",
+    "description": "Elite fitness coaching platform with professional training programs, nutrition tracking, and global leaderboards.",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "iOS, Android",
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "9.99",
+        "priceCurrency": "EUR",
+        "name": "Annual Plan",
+        "description": "Annual subscription, billed as €119.99/year"
+      },
+      {
+        "@type": "Offer",
+        "price": "19.99",
+        "priceCurrency": "EUR",
+        "name": "Monthly Plan",
+        "description": "Monthly subscription"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "reviewCount": "100000"
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="https://www.brainstormen.eu" class="nav-logo" target="_blank" rel="noopener">
+        <span class="logo-text">BRAINSTORMEN.EU</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/" class="nav-link active">Home</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="mailto:stefaan@brainstormen.eu" class="nav-link">Support</a></li>
+        <li><a href="#" class="nav-link">1-on-1 Coaching</a></li>
+      </ul>
+
+      <a href="https://www.brainstormen.eu" class="btn btn-primary nav-cta">Start Free Trial</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="mailto:stefaan@brainstormen.eu">Support</a></li>
+        <li><a href="#">1-on-1 Coaching</a></li>
+      </ul>
+      <a href="https://www.brainstormen.eu" class="btn btn-primary" style="margin-top:24px;display:inline-block;">Start Free Trial</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-video-bg">
+      <img src="images/hero-bg.jpg" alt="Gym background" class="hero-bg-img" onerror="this.style.display='none'" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span>Highly Anticipated App of 2025</span>
+      </div>
+
+      <h1 class="hero-headline reveal">
+        <span class="hero-line">SET THE</span>
+        <span class="hero-line accent-text">STANDARD</span>
+      </h1>
+
+      <p class="hero-sub reveal">
+        It's not just another fitness app, it's a movement. A tool designed to rebuild discipline, redefine excellence, and push individuals to become their best selves — both physically and mentally.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a href="https://www.brainstormen.eu" class="btn btn-primary btn-large">START YOUR JOURNEY</a>
+        <p class="trial-note">✓ 7 Days Free — No commitment</p>
+      </div>
+
+      <div class="hero-platforms reveal">
+        <span class="platform-label">Available on</span>
+        <div class="platform-badges">
+          <div class="platform-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            iOS
+          </div>
+          <div class="platform-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8C2.67 8 2 8.67 2 9.5v7c0 .83.67 1.5 1.5 1.5S5 17.33 5 16.5v-7C5 8.67 4.33 8 3.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-4.97-5.84l1.3-1.3c.2-.2.2-.51 0-.71-.2-.2-.51-.2-.71 0l-1.48 1.48C13.85 1.23 12.95 1 12 1c-.96 0-1.86.23-2.66.63L7.85.15c-.2-.2-.51-.2-.71 0-.2.2-.2.51 0 .71l1.31 1.31C7.15 3.23 6 5 6 7h12c0-2-.15-3.76-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg>
+            Android
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <section id="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="100000">0</span>
+          <span class="stat-suffix">+</span>
+          <p class="stat-label">Real Transformations</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="12">0</span>
+          <p class="stat-label">Elite Programs</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="6">0</span>
+          <p class="stat-label">Years Experience</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-suffix">★</span>
+          <p class="stat-label">App Store Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRANSFORMATIONS ===== -->
+  <section id="transformations" class="section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Results</span>
+        <h2 class="section-title">Real People. <br /><span class="accent-text">Real Results.</span></h2>
+        <p class="section-sub">Every physique started somewhere. These are the people who decided to Set the Standard.</p>
+      </div>
+
+      <div class="transforms-grid">
+        <div class="transform-card reveal">
+          <div class="transform-img-wrap">
+            <img src="images/transform-1.jpg" alt="3-month cut transformation" onerror="this.parentElement.classList.add('img-fallback')" />
+            <div class="transform-overlay">
+              <span class="transform-label">3-Month Cut</span>
+            </div>
+          </div>
+          <div class="transform-info">
+            <p class="transform-user">@gymbronick</p>
+            <p class="transform-result">−18 lbs</p>
+          </div>
+        </div>
+
+        <div class="transform-card reveal">
+          <div class="transform-img-wrap">
+            <img src="images/transform-2.jpg" alt="Body recomposition transformation" onerror="this.parentElement.classList.add('img-fallback')" />
+            <div class="transform-overlay">
+              <span class="transform-label">Body Recomp</span>
+            </div>
+          </div>
+          <div class="transform-info">
+            <p class="transform-user">@morgmovesweight</p>
+            <p class="transform-result">103kg → 86.9kg</p>
+          </div>
+        </div>
+
+        <div class="transform-card reveal">
+          <div class="transform-img-wrap">
+            <img src="images/transform-3.jpg" alt="Multi-year journey transformation" onerror="this.parentElement.classList.add('img-fallback')" />
+            <div class="transform-overlay">
+              <span class="transform-label">2-Year Journey</span>
+            </div>
+          </div>
+          <div class="transform-info">
+            <p class="transform-user">@Samson1792</p>
+            <p class="transform-result">Back Development</p>
+          </div>
+        </div>
+
+        <div class="transform-card reveal">
+          <div class="transform-img-wrap">
+            <img src="images/transform-4.jpg" alt="January to October transformation" onerror="this.parentElement.classList.add('img-fallback')" />
+            <div class="transform-overlay">
+              <span class="transform-label">Jan → Oct</span>
+            </div>
+          </div>
+          <div class="transform-info">
+            <p class="transform-user">@thats_gideon</p>
+            <p class="transform-result">Mental + Physical</p>
+          </div>
+        </div>
+
+        <div class="transform-card reveal">
+          <div class="transform-img-wrap">
+            <img src="images/transform-5.jpg" alt="Fitness comeback transformation" onerror="this.parentElement.classList.add('img-fallback')" />
+            <div class="transform-overlay">
+              <span class="transform-label">The Comeback</span>
+            </div>
+          </div>
+          <div class="transform-info">
+            <p class="transform-user">@visionsbyjay</p>
+            <p class="transform-result">177lbs → 190lbs</p>
+          </div>
+        </div>
+
+        <div class="transform-card reveal">
+          <div class="transform-img-wrap">
+            <img src="images/transform-6.jpg" alt="Never too late fitness transformation" onerror="this.parentElement.classList.add('img-fallback')" />
+            <div class="transform-overlay">
+              <span class="transform-label">Never Too Late</span>
+            </div>
+          </div>
+          <div class="transform-info">
+            <p class="transform-user">@konnorstates</p>
+            <p class="transform-result">Show Prep</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-cta reveal">
+        <a href="https://www.brainstormen.eu" class="btn btn-primary">Start Your Transformation — 7 Days Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Community</span>
+        <h2 class="section-title">Hear From <br /><span class="accent-text">Our Members</span></h2>
+        <p class="section-sub">Real experiences from people who turned their fitness goals into reality.</p>
+      </div>
+
+      <div class="testimonials-track">
+        <div class="testimonials-inner" id="testimonialsInner">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">G</div>
+              <div>
+                <p class="testimonial-name">@gymbronick</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Down 18 lbs and I've never felt stronger. The programs are structured perfectly — no guesswork, just results."</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">M</div>
+              <div>
+                <p class="testimonial-name">@morgmovesweight</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Completed my first full program. The progress tracking keeps me accountable like nothing else has. This app is different."</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">S</div>
+              <div>
+                <p class="testimonial-name">@Samson1792</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"My back has never looked better. The video guidance is crystal clear and the exercise cues actually fixed my form."</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">G</div>
+              <div>
+                <p class="testimonial-name">@thats_gideon</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"This isn't just a fitness app. It transformed my mental health too. The community keeps you going on hard days."</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">J</div>
+              <div>
+                <p class="testimonial-name">@visionsbyjay</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"The training methodology here is legit. I've tried every platform out there and nothing comes close to BRAINSTORMEN's programming quality."</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">K</div>
+              <div>
+                <p class="testimonial-name">@konnorstates</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Prepping for my first show and BRAINSTORMEN is the only platform I trust. The elite prep program is next-level coaching."</p>
+          </div>
+
+          <!-- Duplicates for infinite scroll -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">G</div>
+              <div>
+                <p class="testimonial-name">@gymbronick</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Down 18 lbs and I've never felt stronger. The programs are structured perfectly — no guesswork, just results."</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-avatar">M</div>
+              <div>
+                <p class="testimonial-name">@morgmovesweight</p>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Completed my first full program. The progress tracking keeps me accountable like nothing else has. This app is different."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ATHLETE FEATURE ===== -->
+  <section id="athlete">
+    <div class="athlete-inner">
+      <div class="athlete-img-wrap reveal">
+        <img src="images/athlete.jpg" alt="Elite fitness coach" onerror="this.parentElement.classList.add('img-fallback')" />
+        <div class="athlete-img-overlay"></div>
+      </div>
+      <div class="athlete-content reveal">
+        <span class="section-tag">The Vision</span>
+        <blockquote class="athlete-quote">
+          "The Standard isn't about being perfect, it's about being better. Every single day. Success isn't the absence of failure; it's the ability to rise after it."
+        </blockquote>
+        <p class="athlete-attribution">— BRAINSTORMEN.EU Head Coach</p>
+        <a href="https://www.brainstormen.eu" class="btn btn-primary" style="margin-top:32px;display:inline-block;">Train With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMS ===== -->
+  <section id="programs" class="section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Programs</span>
+        <h2 class="section-title">Programs For <br /><span class="accent-text">Any Goal</span></h2>
+        <p class="section-sub">Unlock the entire collection of targeted workout programs — including Chris's personal training splits — each carefully structured to eliminate plateaus and guide you to consistent gains.</p>
+      </div>
+
+      <div class="programs-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="advanced">Advanced</button>
+        <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+        <button class="filter-btn" data-filter="on-demand">On-Demand</button>
+      </div>
+
+      <div class="programs-grid" id="programsGrid">
+        <div class="program-card reveal" data-level="advanced">
+          <div class="program-img-wrap">
+            <img src="images/program-olympia.jpg" alt="Elite Competition Prep Program" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level advanced">Advanced</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">Elite Competition Prep</h3>
+            <div class="program-meta">
+              <span>7 Weeks</span>
+              <span class="dot">·</span>
+              <span>6 Days/Week</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card reveal" data-level="advanced">
+          <div class="program-img-wrap">
+            <img src="images/program-road.jpg" alt="Road To The Top Program" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level advanced">Advanced</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">Road To The Top</h3>
+            <div class="program-meta">
+              <span>3 Weeks</span>
+              <span class="dot">·</span>
+              <span>5 Days/Week</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card reveal" data-level="advanced">
+          <div class="program-img-wrap">
+            <img src="images/program-bro.jpg" alt="Bro Split Program" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level advanced">Advanced</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">Bro Split</h3>
+            <div class="program-meta">
+              <span>3 Weeks</span>
+              <span class="dot">·</span>
+              <span>5 Days/Week</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card reveal" data-level="advanced">
+          <div class="program-img-wrap">
+            <img src="images/program-arnold.jpg" alt="Legacy Arnold Split Program" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level advanced">Advanced</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">Legacy Arnold Split</h3>
+            <div class="program-meta">
+              <span>4 Weeks</span>
+              <span class="dot">·</span>
+              <span>6 Days/Week</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card reveal" data-level="intermediate">
+          <div class="program-img-wrap">
+            <img src="images/program-ppl.jpg" alt="Push Pull Legs Program" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level intermediate">Intermediate</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">Push, Pull, Legs</h3>
+            <div class="program-meta">
+              <span>3 Weeks</span>
+              <span class="dot">·</span>
+              <span>6 Days/Week</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card reveal" data-level="intermediate">
+          <div class="program-img-wrap">
+            <img src="images/program-elevate.jpg" alt="Elevate 2025 Challenge" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level intermediate">Intermediate</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">Elevate 2025 Challenge</h3>
+            <div class="program-meta">
+              <span>5 Weeks</span>
+              <span class="dot">·</span>
+              <span>5 Days/Week</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card reveal" data-level="intermediate">
+          <div class="program-img-wrap">
+            <img src="images/program-legacy-ppl.jpg" alt="Legacy PPL Program" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level intermediate">Intermediate</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">Legacy PPL</h3>
+            <div class="program-meta">
+              <span>4 Weeks</span>
+              <span class="dot">·</span>
+              <span>6 Days/Week</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card reveal" data-level="on-demand">
+          <div class="program-img-wrap">
+            <img src="images/program-ondemand.jpg" alt="On-Demand Workout Sessions" onerror="this.parentElement.classList.add('img-fallback')" />
+            <span class="program-level on-demand">On-Demand</span>
+          </div>
+          <div class="program-info">
+            <h3 class="program-name">35+ One-Off Sessions</h3>
+            <div class="program-meta">
+              <span>Any time</span>
+              <span class="dot">·</span>
+              <span>All levels</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-cta reveal">
+        <a href="https://www.brainstormen.eu" class="btn btn-primary">Unlock All Programs — 7 Days Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-section">
+    <div class="marquee-track marquee-left">
+      <div class="marquee-inner">
+        <span>Rise 'N' Grind</span><span>·</span>
+        <span>Push Pull Legs</span><span>·</span>
+        <span>Brotein Boys</span><span>·</span>
+        <span>Built Like Blastoise</span><span>·</span>
+        <span>Triple Year Champion</span><span>·</span>
+        <span>Perfect Week</span><span>·</span>
+        <span>Bro Split</span><span>·</span>
+        <span>Tough Sh*t</span><span>·</span>
+        <span>First Bite</span><span>·</span>
+        <span>Olympic Challenge</span><span>·</span>
+        <span>Good Comms</span><span>·</span>
+        <span>Setting the Standard</span><span>·</span>
+        <span>Rise 'N' Grind</span><span>·</span>
+        <span>Push Pull Legs</span><span>·</span>
+        <span>Brotein Boys</span><span>·</span>
+        <span>Built Like Blastoise</span><span>·</span>
+      </div>
+    </div>
+    <div class="marquee-track marquee-right">
+      <div class="marquee-inner">
+        <span>The Lair</span><span>·</span>
+        <span>Top Of The Morning</span><span>·</span>
+        <span>Locked In</span><span>·</span>
+        <span>Encore</span><span>·</span>
+        <span>Preppin' Steppin'</span><span>·</span>
+        <span>Legacy Power-Building</span><span>·</span>
+        <span>Legacy Bro Split</span><span>·</span>
+        <span>4 Weeks to Open</span><span>·</span>
+        <span>The Lair</span><span>·</span>
+        <span>Top Of The Morning</span><span>·</span>
+        <span>Locked In</span><span>·</span>
+        <span>Encore</span><span>·</span>
+        <span>Preppin' Steppin'</span><span>·</span>
+        <span>Legacy Power-Building</span><span>·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== VIDEO FEATURE ===== -->
+  <section id="videos" class="section-feature">
+    <div class="container">
+      <div class="feature-row reveal">
+        <div class="feature-content">
+          <span class="section-tag">Guidance</span>
+          <h2 class="section-title">Easy To Follow <br /><span class="accent-text">Videos</span></h2>
+          <p class="feature-desc">Know exactly what to do every day — eliminate wasted effort with high-definition video guidance, detailed target areas, exercise modifications, and cues to maximize every rep.</p>
+          <ul class="feature-list">
+            <li>HD video demonstrations for every exercise</li>
+            <li>Target muscle group highlighting</li>
+            <li>Form cues and common mistake corrections</li>
+            <li>Exercise modification options</li>
+          </ul>
+          <a href="https://www.brainstormen.eu" class="btn btn-primary">Start Free Trial</a>
+        </div>
+        <div class="feature-visual">
+          <div class="phone-mockup">
+            <img src="images/app-videos.jpg" alt="BRAINSTORMEN workout video feature" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NUTRITION ===== -->
+  <section id="nutrition" class="section-feature alt">
+    <div class="container">
+      <div class="feature-row reveal reverse">
+        <div class="feature-content">
+          <span class="section-tag">Nutrition</span>
+          <h2 class="section-title">Track Your <br /><span class="accent-text">Nutrition</span></h2>
+          <p class="feature-desc">Dial in your nutrition tracking with our comprehensive database of popular restaurants, branded items, and common foods.</p>
+          <ul class="feature-list">
+            <li>10 Million+ foods in the database</li>
+            <li>Barcode scanner for instant tracking</li>
+            <li>Custom macro configuration</li>
+            <li>Restaurant & branded food database</li>
+          </ul>
+          <a href="https://www.brainstormen.eu" class="btn btn-primary">Start Free Trial</a>
+        </div>
+        <div class="feature-visual">
+          <div class="phone-mockup">
+            <img src="images/app-nutrition.jpg" alt="BRAINSTORMEN nutrition tracking" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEADERBOARD ===== -->
+  <section id="leaderboard" class="section-feature">
+    <div class="container">
+      <div class="feature-row reveal">
+        <div class="feature-content">
+          <span class="section-tag">Competition</span>
+          <h2 class="section-title">See How You <br /><span class="accent-text">Stack Up</span></h2>
+          <p class="feature-desc">Track your progress and see how you're stacking up against members worldwide. Earn XP for completing workouts and watch your rank climb as you crush your goals.</p>
+          <ul class="feature-list">
+            <li>Global leaderboard with real-time rankings</li>
+            <li>XP system rewards consistency</li>
+            <li>Milestone medals and achievements</li>
+            <li>Friend pods for team accountability</li>
+          </ul>
+          <a href="https://www.brainstormen.eu" class="btn btn-primary">Join the Competition</a>
+        </div>
+        <div class="feature-visual">
+          <div class="phone-mockup">
+            <img src="images/app-leaderboard.jpg" alt="BRAINSTORMEN global leaderboard" onerror="this.parentElement.classList.add('img-fallback')" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMMUNITY ===== -->
+  <section id="community" class="section-community">
+    <div class="community-bg">
+      <img src="images/app-community.jpg" alt="BRAINSTORMEN community" onerror="this.style.display='none'" />
+      <div class="community-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="community-content reveal">
+        <div class="community-badge">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          In-App Community
+        </div>
+        <h2 class="section-title">You're Not <br /><span class="accent-text">Alone In This</span></h2>
+        <p class="section-sub">Join a community of like-minded individuals committed to higher standards. Share achievements, get support, and stay accountable with real-time motivation from people on the same journey.</p>
+        <a href="https://www.brainstormen.eu" class="btn btn-primary btn-large">Join the Community — Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTAGRAM STRIP (added from competitor research) ===== -->
+  <section id="insta-strip" class="section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Follow Along</span>
+        <h2 class="section-title">@brainstormen.eu on <span class="accent-text">Instagram</span></h2>
+      </div>
+      <div class="insta-grid reveal">
+        <div class="insta-item">
+          <img src="images/insta-1.jpg" alt="BRAINSTORMEN Instagram post 1" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="insta-overlay">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+        </div>
+        <div class="insta-item">
+          <img src="images/insta-2.jpg" alt="BRAINSTORMEN Instagram post 2" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="insta-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="insta-item">
+          <img src="images/insta-3.jpg" alt="BRAINSTORMEN Instagram post 3" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="insta-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="insta-item">
+          <img src="images/insta-4.jpg" alt="BRAINSTORMEN Instagram post 4" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="insta-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="insta-item">
+          <img src="images/insta-5.jpg" alt="BRAINSTORMEN Instagram post 5" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="insta-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+        <div class="insta-item">
+          <img src="images/insta-6.jpg" alt="BRAINSTORMEN Instagram post 6" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="insta-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing" class="section-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag dark">Pricing</span>
+        <h2 class="section-title dark">Upgrade Your Training <br /><span class="accent-text">Standard</span></h2>
+        <p class="section-sub dark">Join over 100,000 members who've transformed their physiques using our elite coaching system.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card reveal">
+          <div class="pricing-top">
+            <p class="plan-name">Monthly</p>
+            <div class="plan-price">
+              <span class="price">€19.99</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="plan-desc">Billed monthly. Cancel anytime.</p>
+          </div>
+          <ul class="plan-features">
+            <li>✓ All workout programs</li>
+            <li>✓ HD video guidance</li>
+            <li>✓ Nutrition tracking</li>
+            <li>✓ Global leaderboard</li>
+            <li>✓ In-app community</li>
+          </ul>
+          <a href="https://www.brainstormen.eu" class="btn btn-outline btn-full">Unlock Instant Access</a>
+        </div>
+
+        <div class="pricing-card featured reveal">
+          <div class="best-value-badge">
+            <span>BEST VALUE</span>
+          </div>
+          <div class="pricing-top">
+            <p class="plan-name">Annual</p>
+            <div class="plan-price">
+              <span class="price">€9.99</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="plan-billed">Billed as €119.99/year</p>
+            <div class="trial-badge">7 Days Free</div>
+          </div>
+          <ul class="plan-features">
+            <li>✓ All workout programs</li>
+            <li>✓ HD video guidance</li>
+            <li>✓ Nutrition tracking</li>
+            <li>✓ Global leaderboard</li>
+            <li>✓ In-app community</li>
+            <li>✓ Priority support</li>
+            <li>✓ Save 50% vs monthly</li>
+          </ul>
+          <a href="https://www.brainstormen.eu" class="btn btn-primary btn-full">Unlock Instant Access</a>
+          <p class="pricing-guarantee">30-day money-back guarantee</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER (added from competitor research) ===== -->
+  <section id="newsletter" class="section-dark">
+    <div class="container">
+      <div class="newsletter-wrap reveal">
+        <div class="newsletter-content">
+          <span class="section-tag">Stay In The Loop</span>
+          <h2 class="newsletter-title">Weekly Training <span class="accent-text">Tips & Updates</span></h2>
+          <p class="newsletter-sub">Get exclusive workout tips, nutrition advice, and early access to new programs — straight from the BRAINSTORMEN coaches.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <div class="newsletter-input-wrap">
+            <input type="email" placeholder="Enter your email address" required class="newsletter-input" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section id="final-cta">
+    <div class="cta-bg">
+      <img src="images/cta-bg.jpg" alt="Gym atmosphere" onerror="this.style.display='none'" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2 class="cta-title">SET THE <span class="accent-text">STANDARD</span></h2>
+        <p class="cta-sub">The world has enough distractions. It's time to refocus. It's time to reclaim discipline. It's time to Set the Standard.</p>
+        <a href="https://www.brainstormen.eu" class="btn btn-primary btn-large">START YOUR JOURNEY</a>
+        <p class="cta-note">7 days free · No credit card required · Cancel anytime</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">BRAINSTORMEN.EU</div>
+          <p class="footer-tagline">BRAINSTORMEN.EU — Set The Standard. Every build. For every Client.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/brainstormen.eu" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-group-title">Navigate</h4>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="mailto:stefaan@brainstormen.eu">Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-group-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-app">
+          <h4 class="footer-group-title">Get The App</h4>
+          <div class="app-store-badges">
+            <a href="#" class="app-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              App Store
+            </a>
+            <a href="#" class="app-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8C2.67 8 2 8.67 2 9.5v7c0 .83.67 1.5 1.5 1.5S5 17.33 5 16.5v-7C5 8.67 4.33 8 3.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-4.97-5.84l1.3-1.3c.2-.2.2-.51 0-.71-.2-.2-.51-.2-.71 0l-1.48 1.48C13.85 1.23 12.95 1 12 1c-.96 0-1.86.23-2.66.63L7.85.15c-.2-.2-.51-.2-.71 0-.2.2-.2.51 0 .71l1.31 1.31C7.15 3.23 6 5 6 7h12c0-2-.15-3.76-2.47-4.84zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg>
+              Google Play
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 BRAINSTORMEN.EU. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
